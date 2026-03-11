@@ -5,4 +5,5 @@ pydantic
 streamlit
 pandas
 python-dotenv
+resend
 elevenlabs
